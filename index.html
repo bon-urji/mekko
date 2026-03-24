@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header>
+  <h2 class="logo">MyPortfolio</h2>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#education">Education</a>
+    <a href="#certificates">Certificates</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<!-- HOME -->
+<section id="home" class="section home">
+  <h1>Hi, I'm a Frontend Developer</h1>
+  <p>I build responsive and interactive web applications</p>
+  <button onclick="scrollToSection('projects')">View My Work</button>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="section">
+  <h2>About Me</h2>
+
+  <div class="about-container">
+
+    <div class="about-image">
+      <img src="images/photo_2025-06-24_16-28-08.jpg" alt="My Photo">
+    </div>
+
+    <div class="about-text">
+      <p>
+        I am a passionate Frontend Developer with a strong interest in building modern,
+        responsive, and user-friendly web applications. I have a background in Electrical
+        and Computer Engineering from Wollega University.
+      </p>
+
+      <p>
+        I have learned web development through multiple platforms and hands-on projects,
+        working with HTML, CSS, and JavaScript to build real-world applications.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education" class="section">
+  <h2>Education</h2>
+
+  <div class="edu-card">
+    <h3>Wollega University</h3>
+    <p><strong>Degree:</strong> Electrical and Computer Engineering</p>
+
+    <p>
+      During my studies, I developed a strong foundation in computer systems, programming,
+      and problem-solving. In addition to my formal education, I actively learned web development
+      through multiple online platforms, where I gained practical skills in HTML, CSS, JavaScript,
+      and frontend frameworks. This combination of academic knowledge and self-learning helped me
+      build real-world projects and strengthen my frontend development skills.
+    </p>
+  </div>
+</section>
+
+<!-- CERTIFICATES -->
+<section id="certificates" class="section">
+  <h2>Certificates</h2>
+
+  <div class="certificates-container">
+
+    <div class="cert-card">
+      <img src="images/photo_2025-07-20_23-10-41.jpg" alt="Certificate">
+      <p>Frontend Libraries</p>
+    </div>
+
+    <div class="cert-card">
+      <img src="images/photo_2025-07-20_23-12-34.jpg" alt="Certificate">
+      <p>Responsive Web Design</p>
+    </div>
+
+    <div class="cert-card">
+      <img src="images/photo_2026-03-21_18-01-00.jpg" alt="Certificate">
+      <p>Fullstack Development</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="section">
+  <h2>Projects</h2>
+
+  <div class="projects-container">
+
+    <div class="card">
+      <img src="images/to.png" alt="Project">
+      <h3>todo list app</h3>
+      <p>Responsive landing page built with HTML, CSS, JS</p>
+    </div>
+
+    <div class="card">
+      <img src="images/javascript.PNG" alt="Project">
+      <h3>Calculator App</h3>
+      <p>Interactive calculator using JavaScript DOM</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section">
+  <h2>Contact Me</h2>
+
+  <div class="contact-container">
+    
+    <div class="contact-info">
+      <p>📧 Email: bonsatamasgen11@gmail.com</p>
+      <p>📞 Phone: +251 918357214</p>
+      <p>📍 Location: Ethiopia</p>
+    </div>
+
+    <form onsubmit="submitForm(event)">
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 My Portfolio</p>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
